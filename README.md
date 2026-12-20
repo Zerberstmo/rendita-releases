@@ -6,8 +6,8 @@ Rendita ist ein Portfolio-Tracker für Windows. Du legst deine Broker-Belege (PD
 Ordner, Rendita bucht sie und rechnet daraus Bestand, Dividenden und die Zahlen für die
 Steuererklärung. Alle Daten bleiben verschlüsselt auf deinem Rechner.
 
-> **Bald verfügbar:** Die erste Version wird gerade vorbereitet. Sobald sie fertig ist, findest du
-> sie unter **[Releases](../../releases/latest)**.
+> **Version 0.9.0 ist da:** eine Vorabversion zum Ausprobieren vor 1.0.0. Download unter
+> **[Releases](../../releases/latest)**.
 
 ![Übersicht](screenshots/uebersicht.png)
 
