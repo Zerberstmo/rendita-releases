@@ -6,7 +6,8 @@ Rendita ist ein Portfolio-Tracker für Windows. Du legst deine Broker-Belege (PD
 Ordner, Rendita bucht sie und rechnet daraus Bestand, Dividenden und die Zahlen für die
 Steuererklärung. Alle Daten bleiben verschlüsselt auf deinem Rechner.
 
-> **Version 0.9.0 ist da:** eine Vorabversion zum Ausprobieren vor 1.0.0. Download unter
+> **Version 0.9.1 ist da:** Vorabversion zum Ausprobieren vor 1.0.0, neu mit verschlüsselten
+> Belegordnern, Buchungsliste und den ersten Fehlerbehebungen aus dem Testbetrieb. Download unter
 > **[Releases](../../releases/latest)**.
 
 ![Übersicht](screenshots/uebersicht.png)
@@ -19,8 +20,12 @@ Steuererklärung. Alle Daten bleiben verschlüsselt auf deinem Rechner.
   automatisch erkannt (Kauf, Verkauf, Sparplan, Dividende, Steuermitteilung, Finanzreport bzw.
   Vermögensübersicht, Jahressteuerbescheinigung, Kosteninformation). Andere Broker: CSV mit eigener
   Spaltenzuordnung oder manuelle Buchung. comdirect-Kunden können Belege auch per Bankzugang abrufen.
+  Optional ein eigener Eingangsordner je Depot; fehlerhafte Belege mit einem Klick erneut einlesen.
+- **Buchungen:** alle Buchungen als Liste, filterbar nach Person, Depot, Art und Jahr, mit Suche;
+  Zurücksetzen für alles, eine Person oder ein Depot (mit automatischer Sicherung vorher).
 - **Dividenden:** gebuchte und erwartete Ausschüttungen nach Monat, Quartal oder Jahr, netto oder
-  brutto, mit Terminen und Prognose.
+  brutto, mit Terminen und Prognose; je Wertpapier, wie viele Zahlungen im Jahr schon eingegangen
+  sind (z. B. „2 von 4 erhalten“).
 - **Steuern:** Jahresübersicht je Person und Depot wie bei einer deutschen Bank (Verlusttöpfe,
   Freistellungsauftrag, Teilfreistellung, Vorabpauschale, Quellensteuer), Zeilen der Anlage KAP,
   Verteilung der Freistellungsaufträge, Jahresende-Tipp, Kostenübersicht, Export als CSV oder PDF.
@@ -64,6 +69,8 @@ Einstellungen › Updates „Jetzt prüfen“ wählen.
 
 - Keine Konten, keine Anmeldung, **keine Telemetrie**.
 - Alle Depotdaten liegen **verschlüsselt** in einer Datei auf deinem PC.
+- Archiv-, Fehler- und Duplikate-Ordner der Belege sind **verschlüsselt, solange Rendita
+  geschlossen ist**. Der Wiederherstellungsschlüssel öffnet Datenbank und Belege – gut aufbewahren.
 - Online ruft Rendita nur ab, was du erlaubst: Kurse, Dividendentermine, ETF-Bestandteile,
   Wertpapierkennungen, die Update-Prüfung – und gesendet werden dabei nur Kennungen wie ISIN oder
   Börsensymbol, **nie** Beträge, Stückzahlen, Namen oder Depotdaten.
