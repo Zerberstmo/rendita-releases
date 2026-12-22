@@ -6,8 +6,8 @@ Rendita ist ein Portfolio-Tracker für Windows. Du legst deine Broker-Belege (PD
 Ordner, Rendita bucht sie und rechnet daraus Bestand, Dividenden und die Zahlen für die
 Steuererklärung. Alle Daten bleiben verschlüsselt auf deinem Rechner.
 
-> **Version 0.9.1 ist da:** Vorabversion zum Ausprobieren vor 1.0.0, neu mit verschlüsselten
-> Belegordnern, Buchungsliste und den ersten Fehlerbehebungen aus dem Testbetrieb. Download unter
+> **Version 0.9.2 ist da:** Vorabversion zum Ausprobieren vor 1.0.0, neu mit einzeln löschbaren
+> Buchungen, dem CSV-Export von Trade Republic und Krypto auf der Übersicht. Download unter
 > **[Releases](../../releases/latest)**.
 
 ![Übersicht](screenshots/uebersicht.png)
@@ -18,11 +18,12 @@ Steuererklärung. Alle Daten bleiben verschlüsselt auf deinem Rechner.
   auf die Bestandteile), mehrere Personen und Depots, Filter je Person oder Depot.
 - **Import:** Ordner wird überwacht. PDF-Belege von **comdirect** und **Trade Republic** werden
   automatisch erkannt (Kauf, Verkauf, Sparplan, Dividende, Steuermitteilung, Finanzreport bzw.
-  Vermögensübersicht, Jahressteuerbescheinigung, Kosteninformation). Andere Broker: CSV mit eigener
+  Vermögensübersicht, Jahressteuerbescheinigung, Kosteninformation), dazu der Transaktionsexport
+  (CSV) von Trade Republic. Andere Broker: CSV mit eigener
   Spaltenzuordnung oder manuelle Buchung. comdirect-Kunden können Belege auch per Bankzugang abrufen.
   Optional ein eigener Eingangsordner je Depot; fehlerhafte Belege mit einem Klick erneut einlesen.
 - **Buchungen:** alle Buchungen als Liste, filterbar nach Person, Depot, Art und Jahr, mit Suche;
-  Zurücksetzen für alles, eine Person oder ein Depot (mit automatischer Sicherung vorher).
+  einzelne Buchungen löschen oder Zurücksetzen für alles, eine Person oder ein Depot (mit automatischer Sicherung vorher).
 - **Dividenden:** gebuchte und erwartete Ausschüttungen nach Monat, Quartal oder Jahr, netto oder
   brutto, mit Terminen und Prognose; je Wertpapier, wie viele Zahlungen im Jahr schon eingegangen
   sind (z. B. „2 von 4 erhalten“).
@@ -30,7 +31,7 @@ Steuererklärung. Alle Daten bleiben verschlüsselt auf deinem Rechner.
   Freistellungsauftrag, Teilfreistellung, Vorabpauschale, Quellensteuer), Zeilen der Anlage KAP,
   Verteilung der Freistellungsaufträge, Jahresende-Tipp, Kostenübersicht, Export als CSV oder PDF.
 - **Krypto:** Tagebuch mit Käufen, Verkäufen und Tauschen, FIFO, Haltefrist von einem Jahr,
-  Freigrenze, Gewinnermittlung.
+  Freigrenze, Gewinnermittlung; Bestand mit Kurs und Wert auch auf der Übersicht.
 - **Planung:** Ziele und FIRE-Rechner, Beobachtungsliste, Sparpläne.
 - **Sicherung:** verschlüsselte Sicherungen (manuell und automatisch, auch auf ein zweites Ziel),
   Wiederherstellung auf einem neuen Rechner, optionales App-Passwort.
