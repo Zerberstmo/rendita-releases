@@ -6,8 +6,8 @@ Rendita ist ein Portfolio-Tracker für Windows. Du legst deine Broker-Belege (PD
 Ordner, Rendita bucht sie und rechnet daraus Bestand, Dividenden und die Zahlen für die
 Steuererklärung. Alle Daten bleiben verschlüsselt auf deinem Rechner.
 
-> **Version 0.9.2 ist da:** Vorabversion zum Ausprobieren vor 1.0.0, neu mit einzeln löschbaren
-> Buchungen, dem CSV-Export von Trade Republic und Krypto auf der Übersicht. Download unter
+> **Version 0.9.3 ist da:** Vorabversion zum Ausprobieren vor 1.0.0, neu mit Abspaltungen,
+> Zusammenlegungen und Splits sowie dem Import aus Portfolio Performance. Download unter
 > **[Releases](../../releases/latest)**.
 
 ![Übersicht](screenshots/uebersicht.png)
@@ -19,11 +19,15 @@ Steuererklärung. Alle Daten bleiben verschlüsselt auf deinem Rechner.
 - **Import:** Ordner wird überwacht. PDF-Belege von **comdirect** und **Trade Republic** werden
   automatisch erkannt (Kauf, Verkauf, Sparplan, Dividende, Steuermitteilung, Finanzreport bzw.
   Vermögensübersicht, Jahressteuerbescheinigung, Kosteninformation), dazu der Transaktionsexport
-  (CSV) von Trade Republic. Andere Broker: CSV mit eigener
+  (CSV) von Trade Republic. **Portfolio Performance:** „Alle Buchungen“ als CSV übernehmen, mit
+  Vorschau vor dem Buchen. Andere Broker: CSV mit eigener
   Spaltenzuordnung oder manuelle Buchung. comdirect-Kunden können Belege auch per Bankzugang abrufen.
   Optional ein eigener Eingangsordner je Depot; fehlerhafte Belege mit einem Klick erneut einlesen.
 - **Buchungen:** alle Buchungen als Liste, filterbar nach Person, Depot, Art und Jahr, mit Suche;
   einzelne Buchungen löschen oder Zurücksetzen für alles, eine Person oder ein Depot (mit automatischer Sicherung vorher).
+- **Kapitalmaßnahmen:** Splits, Abspaltungen, Zusammenlegungen, Umtausch, Bezugsrechte, wertlose
+  Ausbuchung und Depotübertrag; bei comdirect Abspaltung und Zusammenlegung direkt aus der
+  Buchungsanzeige. Hinweis, wenn ein Aktiensplit noch nicht gebucht ist.
 - **Dividenden:** gebuchte und erwartete Ausschüttungen nach Monat, Quartal oder Jahr, netto oder
   brutto, mit Terminen und Prognose; je Wertpapier, wie viele Zahlungen im Jahr schon eingegangen
   sind (z. B. „2 von 4 erhalten“).
